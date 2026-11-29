@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="light">
+<html lang="fr" data-bs-theme="light">
 
 <head>
   <meta charset="utf-8" />
@@ -7,7 +7,8 @@
   <title>CV-leopold-favre</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
   <style>
     body {
       width: 210mm;
@@ -38,15 +39,19 @@
       font-weight: 300;
       font-size: 14px;
       margin-top: 0;
-      margin-bottom: 2px;
+      margin-bottom: 5px;
     }
 
     p {
       font-size: small;
-      margin-top: 8px;
+      margin-top: 0;
       margin-bottom: 10px;
       text-align: justify;
       text-justify: inter-word;
+    }
+
+    ul {
+      margin-bottom: 5px
     }
 
     li {
@@ -86,169 +91,256 @@
 
 <body>
   <div class="row" style="height: 6cm">
-    <img src="me.png" class="picture"/>
+    <img src="me.png" class="picture" />
     <div class="column" style="flex-grow: 1;">
       <h1>Léopold Favre</h1>
       <p>
-        Développeur basé à Orléans avec cinq ans d'expérience, 
-        je suis actuellement à l'écoute de nouvelles opportunités professionnelles.
+        Développeur full-stack basé à Orléans, fort de plus de quatre ans d'expérience.
       </p>
       <p>
-        Je voue une réelle passion au code élégant et maintenable, et j'aspire à transmettre cette passion en tant que Tech Lead, 
-        ou manager d'une équipe de développement d'ici quelques années.
+        Mes technologies de prédilictions sont Java, Python, React et Kubernetes, et je porte un intérêt fort à l'intérgration continue et
+        à la philosophie DevOps.
+      </p>
+      <p>
+        Passionné par la qualité de code et les architectures élégantes,
+        j'aspire à transmettre cette exigence d'ici quelques années
+        en tant que Tech Lead ou manager d'une équipe de développement.
       </p>
       <div class="row">
         <div class="column">
           <p>
-            Email: <a href="mailto:leopold.favre@proton.me">leopold.favre@proton.me</a>
+            E-mail : <a href="mailto:leopold.favre@proton.me">leopold.favre@proton.me</a>
           </p>
           <p>
-            Tel: <a href="tel:+33642362698">0642362698</a>
+            Tél. : <a href="tel:+33642362698">06 42 36 26 98</a>
           </p>
         </div>
         <div class="column">
           <p>
-            Linkedin: <a href="https://www.linkedin.com/in/leopold-favre">linkedin.com/in/leopold.favre</a>
+            Linkedin : <a href="https://www.linkedin.com/in/leopold-favre">linkedin.com/in/leopold-favre</a>
           </p>
         </div>
       </div>
     </div>
   </div>
-  <hr/>
+  <hr />
+  <h2>Compétences</h2>
   <div class="row">
     <div class="column">
-      <h2>Compétences</h2>
       <ul>
-        <li>Analyse des besoins client</li>
-        <li>Apprentissage en autonomie</li>
-        <li>Travail en équipe, formation de collaborateurs</li>
         <li>Développement d'applications web en full-stack</li>
-        <li>Mise en place d'architectures en micro-services</li>
+        <li>Architecture logicielle et applicative, micro-services</li>
         <li>Mise en place de workflows de CI/CD</li>
         <li>Tests unitaires, fonctionnels et end-to-end</li>
-        <li>Maintien d'infrastructures Cloud, philosophie DevOps</li>
-        <li>Sécurité des systèmes d'information et RGPD</li>
-        <li>Gestion de projet en agile (Scrum, Kanban)</li>
-        <li>Développement assisté par IA, mise en place de <i>skills</i></li>
+        <li>Maintenance d'infrastructures cloud, culture DevOps</li>
       </ul>
     </div>
     <div class="column">
-      <h2>Technologies</h2>
       <ul>
-        <li>Langages : Python, Java, Typescript</li>
-        <li>Back-end : Django, FastAPI, JEE, Hibernate, Spring Boot</li>
-        <li>Bases de données : Postgresql, Postgis, Elasticsearch, Mysql</li>
-        <li>Front-end : React.js, Material UI</li>
-        <li>Data : Pandas, Numpy</li>
-        <li>Cloud : AWS, Docker, Kubernetes, Helm, ArgoCD, Terraform</li>
-        <li>Observabilité : Grafana, Prometheus, Amazon Cloudwatch, Kibana</li>
-        <li>Tests : JUnit, Cypress, Vitest, Selenium, Mutmut</li>
-        <li>CI/CD : Gitlab, BitBucket</li>
-        <li>Outils de développement IA: Claude Code, Github Copilot</li>
-        <li>Standards: APIs REST, OAuth2/OpenID connect, XSD</li>
+        <li>Sécurité des systèmes d'information, RGPD, veille</li>
+        <li>Gestion de projet en agile (Scrum, Kanban)</li>
+        <li>Développement assisté par IA, mise en place de <i>skills</i></li>
+        <li>Mentorat, revue de code, recrutement</li>
+        <li>Veille technologique</li>
       </ul>
     </div>
   </div>
-  <hr/>
+  <hr />
   <h2>Expériences</h2>
   <div class="row">
     <div class="column">
       <h3>Axereal</h3>
       <h4>Développeur full-stack - 2025-2026</h4>
+      <ul>
+        <li>
+          Développement backend du portail web destiné aux agriculteurs (>5000 utilisateurs)
+        </li>
+        <li>
+          Lancement comme Lead Dev d'une nouvelle application de suivi des
+          transports de production agricole (>100 utilisateurs)
+        </li>
+        <li>
+          Déploiement du Design System de l'entreprise dans les applications 
+          internes, en collaboration avec la Lead UX Designer. 
+        </li>
+        <li>
+          Développement d'une bilbiothèque Python pour standardiser des pratiques au sein de l'entreprise.
+        </li>
+        <li>
+          Stack :
+          <ul>
+            <li>
+              Backend : Java et Python, Spring Boot, PostgreSQL
+            </li>
+            <li>
+              Frontend : Typescript, React, Material UI
+            </li>
+            <li>
+              Cloud : Azure (Storage, Service Bus, Functions, Entra ID, Graph API), Helm, Kubernetes, Rancher
+            </li>
+            <li>
+              Observabilité : Logstash, Elasticsearch, Kibana
+            </li>
+            <li>
+              IA : GitHub Copilot, Claude Code
+            </li>
+          </ul>
+        </li>
+      </ul>
       <p>
-        Développement et maintien d'applications à destination des agriculteurs et des métiers du grain.
-        Lancement en agile comme lead dev d'une nouvelle application de suivi des 
-        transport de production agricole. Mise en place du Design System de l'entreprise
-        dans les applications internes en collaboration avec la Lead UX Designer. Standardisation
-        des usages de python au sein de l'entreprise.        
+         
       </p>
     </div>
     <div class="column">
       <h3>INSEE</h3>
-      <h4>Lead développeur - 2024-2025</h4>
-      <p>
-        Développement et maintien de l'application de gestion du référentiel 
-        géographique des logements à destination des 
-        mairies de France et des gestionnaires de l'INSEE chargés du recensement.
-        Mise en conditions de sécurité d'applications existantes. Migration de 
-        l'infrastructure monolithique à Kubernetes. Suivi d'audits de sécurité
-      </p>
-    </div>
-    <div class="column">
-      <h3>Meteoswift / Trailstone</h3>
-      <h4>Ingénieur devops python - 2022-2024</h4>
-      <p>
-        Développement et maintien du système de prévisions de production des parcs éoliens 
-        et solaires. Architecture en micro-services serverless. Développement d'une 
-        application web de gestion. Intégration des modèles de machine learning dans 
-        l'infrastructure de production. Migration de l'infrastructure suite au rachat 
-        de l'entreprise.
-      </p>
+      <h4>Analyste développeur - 2024-2025</h4>
+      <ul>
+        <li>
+          Développement et maintenance de l'application de gestion du référentiel
+          géographique des logements.
+        </li>
+        <li>
+          >3000 utilisateurs au sein des mairies des grandes communes et parmi
+          les gestionnaires de l'INSEE
+        </li>
+        <li>
+          Rôle de Lead Dev et Scrum Master en l'absence du chef d'équipe.
+        </li>
+        <li>
+          Migration Java 11 + JEE vers Java 21 + Spring Boot
+        </li>
+        <li>
+          Suivi d'audits de sécurité et mise en conformité
+        </li>
+        <li>
+
+        </li>
+        <li>
+          Stack :
+          <ul>
+            <li>
+              Backend : Java, JEE, Hibernate, PostgreSQL/PostGIS, Elasticsearch
+            </li>
+            <li>
+              Frontend : Typescript, React, Material UI, Openlayers, Redux
+            </li>
+            <li>
+              CI / CD : GitLab CI
+            </li>
+          </ul>
+        </li>
     </div>
   </div>
   <div class="row">
     <div class="column">
-      <h3 class="h3">Meteo*Swift</h3>
+      <h3>Meteo*Swift / Trailstone</h3>
+      <h4>Ingénieur DevOps Python - 2022-2024</h4>
+      <ul>
+        <li>
+          Développement et maintenance du système de prévision de production
+          des parcs éoliens et solaires (>1GW)
+        </li>
+        <li>
+          Développement d'une application web de gestion.
+        </li>
+        <li>
+          Communication majoritairement en anglais
+        </li>
+        <li>
+          Intégration des modèles de machine learning dans l'infrastructure de production.
+        </li>
+        <li>
+          Migration du système vers un nouveau compte AWS suite au rachat de l'entreprise.
+        </li>
+        <li>
+          Stack :
+          <ul>
+            <li>
+              Backend : Python, Django, Pandas, MySQL
+            </li>
+            <li>
+              Cloud : AWS (S3, SQS, RDS, AKS, Lambda, IAM), Terraform, Kubernetes, Helm, ArgoCD
+            </li>
+            <li>
+              CI / CD : Bitbucket Pipelines
+            </li>
+            <li>
+              Observabilité : Grafana, Loki, Prometheus, AWS Cloudwatch
+            </li>
+            <li>IA : ChatGPT</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+    <div class="column">
+      <h3>Meteo*Swift</h3>
       <h4>Stage - 2022 (6 mois)</h4>
-      <p>
-        Développement en python d'un ETL pour des données de prévisions météorologiques. 
-        Analyse et utilisation des API des différents fournisseurs. Intégration au 
-        système de prévisions de production d'énergies renouvelables
-      </p>
-    </div>
-    <div class="column">
-      <h3>Laboratoire CoML (ENS Paris)</h3>
-      <h4>Stage - 2020 (4 mois)</h4>
-      <p>
-        Développement en java d'une bibliothèque a destination de chercheurs 
-        en traitement du langage naturel. Lecture de documentation scientifique, 
-        analyse des besoins des chercheurs, optimisation d'algorithmes
-      </p>
-    </div>
-    <div class="column">
-      <h3>ENSIMAG : Projet génie logiciel</h3>
-      <h4>Projet - 2021 (2 mois)</h4>
-      <p>
-        Développement d'un compilateur pour un langage orienté objet 
-        en équipe de cinq, selon un cahier des charges et une suite de 
-        tests end-to-end donnée. 18/20 obtenu
-      </p>
+      <ul>
+        <li>
+          Développement d'un ETL pour des données de prévisions météorologiques.
+        </li>
+        <li>
+          Utilisation des API des différents fournisseurs.
+        </li>
+        <li>
+          Intégration au système de prévision de production d'énergies renouvelables.
+        </li>
+        <li>
+          >10 fournisseurs, >100Go de données par jour
+        </li>
+        <li>
+          Stack :
+          <ul>
+            <li>
+              Backend : Python, Django, Pandas, MySQL
+            </li>
+            <li>
+              Cloud : AWS (S3, SQS, AKS, RDS), Kubernetes, Helm, ArgoCD
+            </li>
+            <li>
+              Observabilité : Grafana, Loki, Prometheus
+            </li>
+            <li>
+              CI / CD : Bitbucket Pipelines
+            </li>
+          </ul>
+        </li>
+      </ul>
     </div>
   </div>
-  <hr/>
-  <h2>Éducation</h2>
+  <hr />
+  <h2>Formation</h2>
   <div class="row">
     <div class="column">
       <h3>Grenoble INP - ENSIMAG</h3>
       <h4>2019-2022</h4>
-      <p>
-        École d'ingénieurs spécialisée en informatique. 
-        Cursus "Ingénierie des systèmes d'information"
-      </p>
+      <ul>
+        <li>
+          École d'ingénieurs spécialisée en informatique.
+          Filière "Ingénierie des systèmes d'information"
+        </li>
+        <li>
+          Projet "Génie Logiciel" : Développement en équipe de cinq d'un compilateur pour un langage orienté objet,
+          à partir d'un cahier des charges et d'une suite de tests end-to-end imposés.
+        </li>
+      </ul>
     </div>
     <div class="column">
       <h3>Lycée Fénelon (Paris)</h3>
       <h4>2017-2019</h4>
-      <p>
-        Classe préparatoire aux grandes écoles d'ingénieurs MPSI puis MP*.
-      </p>
-    </div>
-    <div class="column">
-      <h3 class="h3">Lycée Rodin (Paris)</h3>
-      <h4>2014-2017</h4>
-      <p>
-        Baccalauréat S option SVT et option Anglais Européen obtenu avec la 
-        mention "très bien" (18,16 de moyenne)
-      </p>
+      <ul>
+        <li>Classes préparatoires scientifiques aux grandes écoles : MPSI puis MP*</li>
+        <li>Réussite au Concours Commun INP et intégration de l'ENSIMAG</li>
+      </ul>
     </div>
   </div>
-  <hr/>
+  <hr />
   <div class="row">
     <div class="column">
       <h3>Langues</h3>
       <ul>
-        <li>Anglais courant (TOEIC niveau B2)</li>
-        <li>Français (Langue maternelle)</li>
+        <li>Anglais professionnel (TOEIC, niveau B2)</li>
+        <li>Français : langue maternelle</li>
       </ul>
     </div>
     <div class="column">
@@ -260,8 +352,7 @@
     <div class="column">
       <h3>Centres d'intérêt</h3>
       <ul>
-        <li>Musculation & course à pieds</li>
-        <li>Jeux vidéo</li>
+        <li>Musculation et course à pied</li>
         <li>Logiciels libres</li>
       </ul>
     </div>
