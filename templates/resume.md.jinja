@@ -1,0 +1,89 @@
+# resume : génération de cv via templates
+
+## Pourquoi ce dépôt ?
+
+J'ai pour habitude depuis quelques années de faire mon cv en html pur dans ce dépôt. 
+
+Cette méthode permet de créer des documents propres où tout est homogène et bien aligné, mais cela a le défaut de mêler le contenu 
+et le layout dans le même fichier, ce qui rend difficile la modification de l'un ou de l'autre indépendemment.
+
+Je me suis donc donné le défi le temps d'une soirée d'écrire, sans assistance par IA pour l'exercice, de développer un petit script 
+qui me permetterait de transformer une configuration JSON en un CV d'après un template HTML.
+
+En bonus, ce README également généré via templating contient les mêmes informations que mon CV.
+
+## Utilisation
+
+La dernière version de chromium est nécéssaire pour le rendu du pdf.
+
+Pour lancer le script, installer les dépendances :
+
+```sh
+pip install -r requirements.txt
+```
+
+Puis, exécuter le rendu du CV des informations au format JSON via:
+
+```sh
+python resume.py render resume.json
+```
+
+Pour consulter le schéma du json attendu par la commande render :
+
+```sh
+python resume.py schema
+```
+
+
+# {{ resume.header.title }}
+
+{% for paragraph in resume.header.paragraphs%}
+{{ paragraph }}
+{% endfor %}
+
+## Compétences
+
+{% for skill in resume.skills  %}
+- {{ skill }}
+{% endfor %}
+
+## Expériences
+
+{% for experience in resume.experiences %}
+
+### {{ experience.company }}
+
+#### {{ experience.jobtitle }} {{experience.time_descriptor}}
+
+{% for project in experience.projects %}
+- {{ project }}
+{% endfor %}
+- Stack :
+    {% for stack_entry in experience.stack %}
+    - {{ stack_entry }}
+    {% endfor %}
+{% endfor %}
+
+## Formation
+ 
+{% for education_entry in resume.education %}
+
+### {{ education_entry.location }}
+
+#### {{ education_entry.time_descriptor }}
+     
+{% for milestone in education_entry.milestones %}
+- {{ milestone }}
+{% endfor %}
+
+{% endfor %}
+
+## Autres
+
+{% for other_entry in resume.other %}
+### {{ other_entry.title }}
+
+{% for bullet_point in other_entry.bullet_points %}
+- {{ bullet_point }}
+{% endfor %}
+{% endfor %}

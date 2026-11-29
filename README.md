@@ -1,81 +1,128 @@
+# resume : génération de cv via templates
+
+## Pourquoi ce dépôt ?
+
+J'ai pour habitude depuis quelques années de faire mon cv en html pur dans ce dépôt. 
+
+Cette méthode permet de créer des documents propres où tout est homogène et bien aligné, mais cela a le défaut de mêler le contenu 
+et le layout dans le même fichier, ce qui rend difficile la modification de l'un ou de l'autre indépendemment.
+
+Je me suis donc donné le défi le temps d'une soirée d'écrire, sans assistance par IA pour l'exercice, de développer un petit script 
+qui me permetterait de transformer une configuration JSON en un CV d'après un template HTML.
+
+En bonus, ce README également généré via templating contient les mêmes informations que mon CV.
+
+## Utilisation
+
+La dernière version de chromium est nécéssaire pour le rendu du pdf.
+
+Pour lancer le script, installer les dépendances :
+
+```sh
+pip install -r requirements.txt
+```
+
+Puis, exécuter le rendu du CV des informations au format JSON via:
+
+```sh
+python resume.py render resume.json
+```
+
+Pour consulter le schéma du json attendu par la commande render :
+
+```sh
+python resume.py schema
+```
+
+
 # Léopold Favre
 
-Ingénieur logiciel basé à Orléans, spécialisé dans le cloud, la data et développement web. Je m'intéresse particulièrement aux domaines métier qui concernent l'environnement, l'économie sociale et solidaire et l'administration publique.
+Développeur full-stack basé à Orléans, plus de quatre ans d&#39;expérience. Technologies de prédilection : Python, Java, React et Kubernetes, avec un intérêt marqué pour l&#39;intégration continue et la culture DevOps.
+Passionné par la qualité de code et les architectures élégantes, j&#39;aspire à transmettre cette exigence d&#39;ici quelques années en tant que Tech Lead ou manager d&#39;une équipe de développement.
 
-- email: [leopold.favre@proton.me](mailto:leopold.favre@proton.me)
-- tel: [0642362698](tel:+33642362698)
-- github: [github.com/lfavre13](https://github.com/lfavre13)
-- linkedin: [linkedin.com/in/leopold-favre](https://www.linkedin.com/in/leopold-favre)
+## Compétences
+
+- Architecture logicielle et applicative, micro-services
+- Mentorat et revue de code
+- Gestion de projet agile (Scrum, Kanban), rôle de Scrum Master
+- Qualité : tests unitaires, fonctionnels et end-to-end
+- Sécurité des systèmes d&#39;information, RGPD
+- Développement assisté par IA, mise en place de skills
 
 ## Expériences
 
+
+### Axereal
+
+####  Juillet 2025 - Aujourd&#39;hui
+
+- Développement du back-end du portail web des agriculteurs.
+- Référend technique sur le démarrage d&#39;une application de suivi des transports de production agricole.
+- Déploiement du Design System dans les applications internes, avec la Product Designeuse.
+- Bibliothèque Python interne de standardisation des pratiques, adoptée dans 2 projets à ce jour.
+- Stack :
+    - Back-end : Java, Python, Spring Boot, PostgreSQL
+    - Front-end : TypeScript, React, Material UI
+    - Cloud : Azure (Functions, Service Bus, Entra ID), Kubernetes, Helm, Rancher
+    - Observabilité : ELK
+    - IA : Claude Code, GitHub Copilot 
+
 ### INSEE
 
-#### "Analyste Développeur" - 2024 à Aujourd'hui
+####  Juillet 2024 - Juillet 2025
 
-Développement et maintien d'une application déployée dans les mairies de France pour référencer les logements des communes, les échantilloner et préparer les enquêtes des recensement. Développement d'une application cartographique de classement des communes de France.
+- Développement et maintenance du référentiel géographique des logements.
+- &gt; 3 000 utilisateurs : grandes communes et gestionnaires INSEE.
+- Lead Dev et Scrum Master par intérim.
+- Migration de Java 11 / JEE vers Java 21 / Spring Boot.
+- Suivi d&#39;audits de sécurité et mise en conformité.
+- Stack :
+    - Back-end : Java, JEE, Spring Boot, Hibernate, PostgreSQL/PostGIS, Elasticsearch
+    - Front-end : TypeScript, React, Redux, Material UI, OpenLayers
+    - CI/CD : GitLab CI
 
-- Front-end : typescript, react, vite, material UI, openlayers.
-- Back-end : Java, JEE, hibernate, spring boot.
-- Tests: junit, cypress, vitest, selenium.
-- Bases de donneés : postgresql, postgis, elasticsearch.
-- Infrastructure : VMWare, puppet, rundeck.
-- Gestion de versions et de projet : gitlab.
+### Meteo*Swift / Trailstone
 
-### Meteoswift / Trailstone
+####  Février 2022 - Mars 2024
 
-#### "Ingénieur devOps python" - 2022-2024
+- Système de prévision de production des parcs éoliens et solaires (&gt; 1 GW).
+- ETL des prévisions météorologiques (&gt; 10 fournisseurs, &gt; 100 Go par jour).
+- Mise en production des modèles de machine learning.
+- Développement d&#39;une application web de gestion.
+- Migration de l&#39;infrastructure AWS suite au rachat de l&#39;entreprise sans downtime
+- Création d&#39;une solution de suivi des chemins de données de bout-en-bout d&#39;après les logs des microservices
+- Stack :
+    - Back-end : Python, Django, Pandas, MySQL
+    - Cloud : AWS (S3, SQS, RDS, EKS, Lambda), Terraform, Kubernetes, Helm, ArgoCD
+    - CI/CD : Bitbucket Pipelines
+    - Observabilité : Grafana, Loki, Prometheus, CloudWatch
 
-Développement et maintien du système de prévisions de production des parcs éoliens et solaires. Intégration des modèles de machine learning dans l'infrastructure de production. Migration de l'infrastructure suite au rachat de l'entreprise.
-
-- Back-end / front-end : python, django, celery
-- Microservices : python, pandas.
-- Tests: pytest, mutmut.
-- Infrastructure : AWS (eks, lambda, ecs), Kubernetes.
-- Infrastructure as code : terraform, helm, argocd.
-- Bases de données : rds, mysql
-- Observabilité : loki, prometheus, grafana, cloudwatch.
-- Gestion de versions et de projet: bitbucket, jira.
-
-### Meteoswift
-
-#### Stage - 2022 (6 mois)
-
-Développement en python d'un ETL pour des données de prévisions météorologiques. Analyse et utilisation des API des différents fournisseurs. Intégration au système de prévisions de production d'énergies renouvelables
-
-### Laboratoire CoML (ENS Paris)
-
-#### Stage - 2020 (4 mois)
-
-Développement en java d'une bibliothèque a destination de chercheurs en traitement du langage naturel. Lecture de documentation scientifique, analyse des besoins des chercheurs, optimisation d'algorithmes
-
-### ENSIMAG : Projet génie logiciel
-
-#### Projet - 2021 (2 mois)
-
-Développement d'un compilateur pour un langage orienté objet en équipe de cinq, selon un cahier des charges et une suite de tests end-to-end donnée. 18/20 obtenu
-
-## Éducation
+## Formation
+ 
 
 ### Grenoble INP - ENSIMAG
 
-#### 2019-2022
+#### Septembre 2019 - Juillet 2022
+     
+- École d&#39;ingénieurs en informatique, filière « Ingénierie des systèmes d&#39;information »
+- Projet Génie Logiciel : compilateur d&#39;un langage orienté objet, en équipe de cinq, à partir d&#39;un cahier des charges et de tests end-to-end imposés
 
-École d'ingénieurs spécialisée en informatique. Cursus "Ingénierie des systèmes d'information"
 
 ### Lycée Fénelon (Paris)
 
-#### 2017-2019
+#### Septembre 2017 - Juillet 2019
+     
+- Classes préparatoires MPSI puis MP*
+- Admission à l&#39;ENSIMAG via le Concours Commun INP, admissibilité au Concours Commun Mines-Pont
 
-Classe préparatoire aux grandes écoles d'ingénieurs MPSI puis MP\*.
-
-### Lycée Rodin (Paris)
-
-#### 2014-2017
-
-Baccalauréat S option SVT et option Anglais Européen obtenu avec la mention "très bien"
 
 ## Autres
 
-- Permis B
-- TOEIC Niveau B2
+### Centres d&#39;intérêt
+
+- Anglais professionnel (TOEIC B2), deux ans en environnement anglophone
+- Français : langue maternelle
+### Centres d&#39;intérêt
+
+- Musculation et course à pied
+- Logiciels libres

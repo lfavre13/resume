@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="light">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV-leopold-favre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+  <style>
+    body {
+      width: 210mm;
+      height: 297mm;
+      font-family: Roboto, sans-serif;
+      font-weight: 300;
+    }
+
+    h1 {
+      font-weight: 300;
+      margin-top: 0;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-weight: 400;
+      margin-top: 0;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      font-weight: 400;
+      margin-top: 0;
+      margin-bottom: 5px;
+    }
+
+    h4 {
+      font-weight: 400;
+      font-size: 14px;
+      margin-top: 0;
+      margin-bottom: 5px;
+    }
+
+    p {
+      font-size: small;
+      margin-top: 0;
+      margin-bottom: 4px;
+    }
+
+    .justify {
+      text-align: justify;
+      text-justify: inter-word;
+    }
+
+
+    ul {
+      margin-bottom: 5px
+    }
+
+    li {
+      font-size: small;
+    }
+
+    .picture {
+      height: 100%;
+      border-radius: 0.5cm;
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+
+    .row {
+      display: flex;
+      flex-direction: row;
+      gap: 20px
+    }
+
+    .column {
+      display: flex;
+      flex: 1 1 0px;
+      flex-direction: column;
+    }
+
+    hr {
+      background-color: rgb(255, 165, 0);
+      height: 1px;
+      border: none;
+    }
+
+    .experience hr {
+      width: 90%;
+      background-color: rgba(255, 165, 0, 0.5);
+    }
+
+    ul {
+      margin-top: 0;
+      padding-left: 20px;
+    }
+
+    .experience {
+      margin-bottom: 10px;
+    }
+
+    .experience .projects {
+      flex: 3 1 0px;
+    }
+
+    .experience .stack {
+      flex: 2 1 0px;
+    }
+
+    .experience .stack ul {
+      margin-bottom: 0;
+    }
+
+    .experience .stack li {
+      margin-bottom: 2px;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="row" style="height: 5cm">
+    <img src="{{ resume.header.picture }}" class="picture" />
+    <div class="column" style="flex-grow: 1;">
+      <h1>{{ resume.header.title }}</h1>
+        {% for paragraph in resume.header.paragraphs%}
+        <p class="justify">{{ paragraph }}</p>
+        {% endfor %}
+      <div class="row">
+        <div class="column">
+          {% for link in resume.header.links  %}
+          {% if loop.index0 % 2 == 0 %}
+          <p>{{ link.title }} : <a href="{{ link.href }}">{{ link.text }}</a></p>
+          {% endif %}
+          {% endfor %}
+        </div>
+        <div class="column">
+          {% for link in resume.header.links  %}
+          {% if loop.index0 % 2 == 1 %}
+          <p>{{ link.title }} : <a href="{{ link.href }}">{{ link.text }}</a></p>
+          {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+  <hr />
+  <h2>Compétences</h2>
+  <div class="row">
+    <div class="column">
+      <ul>
+        {% for skill in resume.skills  %}
+        {% if loop.index0 % 2 == 0 %}
+        <li>{{ skill }}</li>
+        {% endif %}
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="column">
+      <ul>
+        {% for skill in resume.skills  %}
+        {% if loop.index0 % 2 == 1 %}
+        <li>{{ skill }}</li>
+        {% endif %}
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+  <hr />
+  <h2>Expériences</h2>
+  {% for experience in resume.experiences %}
+  <div class="experience">
+    <h3>{{ experience.company }}</h3>
+    <h4>{{ experience.jobtitle }} {{experience.time_descriptor}}</h4>
+    <div class="row">
+      <div class="column projects">
+        {% for project in experience.projects %}
+        <p>{{ project }}</p>
+        {% endfor %}
+      </div>
+      <div class="column stack">
+        <ul>
+          {% for stack_entry in experience.stack %}
+          <li>{{ stack_entry }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+    {% if not loop.last %}
+    <hr/>
+    {% endif %}
+  </div>
+  {% endfor %}
+  <hr />
+  <h2>Formation</h2>
+  <div class="row">
+    {% for education_entry in resume.education %}
+    <div class="column">
+      <h3>{{ education_entry.location }}</h3>
+      <h4>{{ education_entry.time_descriptor }}</h4>
+      <ul>
+        {% for milestone in education_entry.milestones %}
+        <li>{{ milestone }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
+  <hr />
+  <div class="row">
+    {% for other_entry in resume.other %}
+    <div class="column">
+      <h3>{{ other_entry.title }}</h3>
+      <ul>
+        {% for bullet_point in other_entry.bullet_points %}
+        <li>{{ bullet_point }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
+</body>
+
+</html>
