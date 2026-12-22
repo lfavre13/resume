@@ -1,0 +1,104 @@
+education:
+    - end_date: "2022-07-01"
+      location: Grenoble INP - ENSIMAG
+      milestones:
+          - École d'ingénieurs en informatique, filière « Ingénierie des systèmes d'information
+            »
+          - "Projet Génie Logiciel : compilateur d'un langage orienté objet, en équipe de
+            cinq, à partir d'un cahier des charges et de tests end-to-end imposés"
+      start_date: "2019-09-01"
+    - end_date: "2019-07-01"
+      location: Lycée Fénelon (Paris)
+      milestones:
+          - Classes préparatoires MPSI puis MP*
+          - Admission à l'ENSIMAG via le Concours Commun INP, admissibilité au Concours Commun
+            Mines-Pont
+      start_date: "2017-09-01"
+experiences:
+    - company: Axereal
+      end_date: null
+      job_title: Développeur full-stack
+      projects:
+          - Développement du back-end du portail web des agriculteurs.
+          - Référend technique sur le démarrage d'une application de suivi des transports
+            de production agricole.
+          - Déploiement du Design System dans les applications internes, avec la Product Designeuse.
+          - Bibliothèque Python interne de standardisation des pratiques, adoptée dans 2 projets
+            à ce jour.
+      stack:
+          - "Back-end : Java, Python, Spring Boot, PostgreSQL"
+          - "Front-end : TypeScript, React, Material UI"
+          - "Cloud : Azure (Functions, Service Bus, Entra ID), Kubernetes, Helm, Rancher"
+          - "Observabilité : ELK"
+          - "IA : Claude Code, GitHub Copilot "
+      start_date: "2025-07-01"
+    - company: INSEE
+      end_date: "2025-07-31"
+      job_title: Analyste développeur
+      projects:
+          - Développement et maintenance du référentiel géographique des logements.
+          - "> 3 000 utilisateurs : grandes communes et gestionnaires INSEE."
+          - Lead Dev et Scrum Master par intérim.
+          - Migration de Java 11 / JEE vers Java 21 / Spring Boot.
+          - Suivi d'audits de sécurité et mise en conformité.
+      stack:
+          - "Back-end : Java, JEE, Spring Boot, Hibernate, PostgreSQL/PostGIS, Elasticsearch"
+          - "Front-end : TypeScript, React, Redux, Material UI, OpenLayers"
+          - "CI/CD : GitLab CI"
+      start_date: "2024-07-01"
+    - company: Meteo*Swift / Trailstone
+      end_date: "2024-03-01"
+      job_title: Ingénieur DevOps Python
+      projects:
+          - Système de prévision de production des parcs éoliens et solaires (> 1 GW).
+          - ETL des prévisions météorologiques (> 10 fournisseurs, > 100 Go par jour).
+          - Mise en production des modèles de machine learning.
+          - Développement d'une application web de gestion.
+          - Migration de l'infrastructure AWS suite au rachat de l'entreprise sans downtime
+          - Création d'une solution de suivi des chemins de données de bout-en-bout d'après
+            les logs des microservices
+      stack:
+          - "Back-end : Python, Django, Pandas, MySQL"
+          - "Cloud : AWS (S3, SQS, RDS, EKS, Lambda), Terraform, Kubernetes, Helm, ArgoCD"
+          - "CI/CD : Bitbucket Pipelines"
+          - "Observabilité : Grafana, Loki, Prometheus, CloudWatch"
+      start_date: "2022-02-01"
+header:
+    links:
+        - href: mailto:leopold.favre@proton.me
+          text: leopold.favre@proton.me
+          title: E-mail
+        - href: tel:+33642362698
+          text: 06 42 36 26 98
+          title: Tél.
+        - href: https://www.linkedin.com/in/leopold-favre
+          text: linkedin.com/in/leopold-favre
+          title: LinkedIn
+        - href: https://github.com/lfavre13
+          text: github.com/lfavre13
+          title: GitHub
+    paragraphs:
+        - "Développeur full-stack basé à Orléans, plus de quatre ans d'expérience. Technologies
+          de prédilection : Python, Java, React et Kubernetes, avec un intérêt marqué pour
+          l'intégration continue et la culture DevOps."
+        - Passionné par la qualité de code et les architectures élégantes, j'aspire à transmettre
+          cette exigence d'ici quelques années en tant que Tech Lead ou manager d'une équipe
+          de développement.
+    picture: ./me.jpg
+    title: Léopold Favre
+other:
+    - bullet_points:
+          - Anglais professionnel (TOEIC B2), deux ans en environnement anglophone
+          - "Français : langue maternelle"
+      title: Centres d'intérêt
+    - bullet_points:
+          - Musculation et course à pied
+          - Logiciels libres
+      title: Centres d'intérêt
+skills:
+    - Architecture logicielle et applicative, micro-services
+    - Mentorat et revue de code
+    - Gestion de projet agile (Scrum, Kanban), rôle de Scrum Master
+    - "Qualité : tests unitaires, fonctionnels et end-to-end"
+    - Sécurité des systèmes d'information, RGPD
+    - Développement assisté par IA, mise en place de skills
